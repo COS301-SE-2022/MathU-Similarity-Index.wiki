@@ -24,5 +24,139 @@ App - Application
 
 SRS - System Requirements Specification
 
+## 2. General Description of Product
+
+### 2.1 Context of Product
+
+There are a finite number of different “types” of problems that students solve as part of their homework exercises. But there are an infinite number of different variations to these problem types. Students are aware of many free software's that are capable of solving these problems and providing an answer, however most of these free software's don’t provide you with the steps to get to that answer. This is where the MathU’s Similarity Index comes in.
+
+### 2.2 Product Function
+
+Our system should be able to identify from a database a list of similar problems, display a sorted list based on the confidence of our algorithm, where the user can select a problem of their choice and then view the corresponding memorandum. This allows students to see how a similar problem is solved allowing them to improve the efficiency of their studies, and not simply just plagiarise their answers.
+
+### 2.3 User Characteristics
+
+Our expected users are students, from primary school through to university level. It's not limited to students but the context of the provided solutions will be academic. 
+
+### 2.4 Constraints
+
+2.4.1 The product's efficacy will be closely tied to the expansiveness of the database it has access to, with larger databases being more 
+             likely to contain more similar problems. 
+
+2.4.2 The system will have to function as a mobile application and as a website, which most likely means there will have to be a background server hosted through some means, that our apps then interface with through an API.
+
+2.4.3 All external libraries & API’s must be open source and free to use.
+
+2.4.4 The indexing of the database must be automatic, no human oversight must be needed for indexing new or existing content.
+
+2.4.5 Use the input dataset provided by MathU.
+
+2.4.6 The input must be a TeX string that matches the content in the provided dataset.
+
+2.4.7 We have until 07 September 2022 to have the final version in release.
+
+### 2.5 Assumptions and Dependencies
+
+We are under the assumption that there exists a database that contains “seen-before” problems with associated memorandums that we can search through for similarities.We also assume that all the answers in the memorandum are correct.
+
+## 3. Specific Requirements
+
+### Functional Requirements
+
+3.1.1 Consume an unseen problem, and display a list of similar problems.
+
+3.1.2 The list should be organised based on how similar the problems are to the input (confidence rating).
+
+3.1.3 A user can then select a problem from the list to view its memo.
+
+### Optional Functional Requirements
+
+3.2.1 User profiles (logging in / signing up)
+
+3.2.2 Users can save memos and organise them into folders or groups
+
+3.2.3 Users can switch between light and dark mode (this is remembered by the system)
+
+3.2.4 Should suggest alternatives when users enter input that is not identifiable
+
+3.2.5 Users can view their search history (Previous Search Queries).
+
+### 3.3 External Interface Requirements
+
+#### 3.3.1 User Interfaces
+
+3.3.1.1 Search Bar
+
+3.3.1.2 Mathematical visual keyboard
+
+3.3.1.3 Results display list
+
+### 3.4 Performance Requirements
+
+3.4.1 Search algorithm needs to be performed in a reasonable amount of time.
+
+3.4.2 The confidence rating needs to be an accurate reference for users to see how similar a problem is to theirs.
+
+### 3.5 Design Constraints
+
+3.5.1 The fonts we use need to be neat and readable
+
+3.5.2 We need to have our own keyboard that appears when users start typing in the search bar. This keyboard needs to fit neatly on the screen without the user having to scroll horizontally to get the different ends of the keyboard.
+
+3.5.3 Search bar and output fields need to be responsive. Horizontal scrolling will be disabled.
+
+3.5.4 The colour scheme we choose needs to have a good contrast to improve readability.
+
+### 3.6 Non Functional Requirements
+
+#### 3.6.1 Availability
+
+3.6.1.1 The system needs to be able to work on mobile devices as well as laptops and PCs.
+
+3.6.1.2 The system should work Windows and Android operating systems.
+
+#### 3.6.2 Security
+
+3.6.2.1 User account passwords need to be secured through encryption.
+
+3.6.2.2 Need to protect search bar against SQL Injections.
+
+#### 3.6.3 Maintainability
+
+3.6.3.1 Adding new entries to the database should not produce any breaking errors.
+
+3.6.3.2 The system should be scalable to allow for future implementations.
+
+### 3.7 Class Diagram
+
+![MathUDiagramV2](https://user-images.githubusercontent.com/74461990/167756405-ce11f540-a85e-41f6-b750-4e1782fe167e.png)
+
+### 3.8 Traceability Matrix
+
+// TO BE DONE BY 12TH @RISENGA AND @TAWANDA
+
+### 3.9 Use Case Diagram
+
+// TO BE FINALISED AFTER SCRUM MEETING ON THE 11th of May
+
+### 3.10 Other Requirements
+
+// TO DO
+
+## 4. Appendices
+
+// TO DO
+
+
+
+
+
+
+
+
+
+
+
+
 
 
