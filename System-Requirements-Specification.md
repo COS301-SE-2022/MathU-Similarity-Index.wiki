@@ -61,7 +61,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ## 3. Specific Requirements
 
-### Functional Requirements
+### 3.1 Functional Requirements
 
 3.1.1 Consume an unseen problem, and display a list of similar problems.
 
@@ -69,7 +69,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 3.1.3 A user can then select a problem from the list to view its memo.
 
-### Optional Functional Requirements
+### 3.2 Optional Functional Requirements
 
 3.2.1 User profiles (logging in / signing up)
 
