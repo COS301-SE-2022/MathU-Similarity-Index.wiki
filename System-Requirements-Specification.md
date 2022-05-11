@@ -137,7 +137,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.9 Use Case Diagram
 
-// TO BE FINALISED AFTER SCRUM MEETING ON THE 11th of May
+![MathUusecase_diagram drawio (1)](https://user-images.githubusercontent.com/85702473/167875229-2f6e701c-2fe5-4a8a-8e32-bdd8163cfc67.png)
 
 ### 3.10 Other Requirements
 
