@@ -4,13 +4,13 @@
 
 ###  1.1 Purpose of Document
 
-The purpose of this SRS document is to highlight the functional and non-functional requirements of the MathU Learning App.
+The purpose of this SRS document is to highlight the functional and non-functional requirements of the MathU Similarity Index App.
 
 ###  1.2 Scope of Product
 
-The MathU Learning App will accept a mathematical problem as user input and return a list of similar equations, along with detailed steps on how to solve those problems. The app should also provide a confidence rating for each equation returned by the algorithm. This confidence rating is used to show how similar the returned equation is to the user input.
+The MathU Similarity Index App will accept a mathematical problem as user input and return a list of similar equations, along with detailed steps on how to solve those problems. The app should also provide a confidence rating for each equation returned by the algorithm. This confidence rating is used to show how similar the returned equation is to the user input.
 
-The MathU Learning App should not attempt to solve the algebraic equation that a user will input. The app should instead return a list of similar equations that have already been solved from the database so students can solve it themselves and learn from the process.
+The MathU Similarity Index App should not attempt to solve the algebraic equation that a user will input. The app should instead return a list of similar equations that have already been solved from the database so students can solve it themselves and learn from the process.
 
 ###  1.3 Acronyms, Abbreviations, Definitions
 
@@ -36,7 +36,7 @@ Our system should be able to identify from a database a list of similar problems
 
 ### 2.3 User Characteristics
 
-Our expected users are students, from primary school through to university level. It's not limited to students but the context of the provided solutions will be academic. 
+Our expected users are students, from primary school through to highschool level. It's not limited to students but the context of the provided solutions will be academic. 
 
 ### 2.4 Constraints
 
@@ -57,7 +57,7 @@ Our expected users are students, from primary school through to university level
 
 ### 2.5 Assumptions and Dependencies
 
-We are under the assumption that there exists a database that contains “seen-before” problems with associated memorandums that we can search through for similarities.We also assume that all the answers in the memorandum are correct.
+We are under the assumption that there exists a database that contains “seen-before” problems with associated memorandums that we can search through for similarities.We also assume that all the answers in the memorandums are correct.
 
 ## 3. Specific Requirements
 
