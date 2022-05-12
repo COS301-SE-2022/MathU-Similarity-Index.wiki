@@ -139,15 +139,67 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ![MathUusecase_diagram drawio (1)](https://user-images.githubusercontent.com/85702473/167875229-2f6e701c-2fe5-4a8a-8e32-bdd8163cfc67.png)
 
-### 3.10 Other Requirements
+### 3.10 Service Contracts
 
-// TO DO
+**3.10.1 Search Bar**
 
-## 4. Appendices
+Pre-conditions:
+* Receives a math problem as input in the form of a TeX string.
+* Database is populated with numerous math problems. 
 
-// TO DO
+Post-conditions:
+* Returns a list of similar problems found in the database.
+* This list is ordered according to a confidence score.
 
+Actor: 
+* User
 
+Scenario:
+* The user enters the problem they wish to find similarities for into the Search Bar, then after pressing the enter key, the app will return a list of problems similar to the entered one. 
+
+**3.10.2 Confidence Score**
+
+Pre-conditions:
+* Has some input string.
+* Provided with a string from the database.
+
+Post-conditions:
+* Returns the evaluation calculated based on the comparison between the input string and the current database string.
+
+Actor:
+* AI
+
+Scenario:
+* After the user has entered their problem, the system will iterate through all of the problems in the database evaluating their similarity one by one.
+
+**3.10.3 History**
+
+Pre-conditions:
+* The user has previously searched for a problem in this session.
+
+Post-conditions:
+* When clicking on the search bar the user should see a list of their previous inputs.
+
+Actor:
+* User
+
+Scenario:
+* The user has been hard at work searching our database for a variety of problems and now wishes to go back to a result they had previously gotten, upon clicking on the search bar they are presented with a drop down of their previous inputs (stored in cookies/session) and clicking on one of these will auto-fill it into the search bar.
+
+**3.10.4 View all problems** 
+
+Pre-conditions:
+* Problems exist in the database
+* The user clicks the button.
+
+Post-conditions:
+* All the problems in our database are displayed to the user in a neat fashion.
+
+Actor:
+* User
+
+Scenario:
+* The user wishes to peruse example problems, or manually view the database, they click on the view all problems button, and the system then displays all the information.
 
 
 
