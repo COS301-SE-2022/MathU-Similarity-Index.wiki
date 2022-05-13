@@ -81,67 +81,77 @@ We are under the assumption that there exists a database that contains “seen-b
 
 3.2.5 Users can view their search history (Previous Search Queries).
 
-### 3.3 External Interface Requirements
+### 3.3 Use Cases
 
-#### 3.3.1 User Interfaces
+#### 3.3.1 Core Use Cases
 
-3.3.1.1 Search Bar
+//in here
 
-3.3.1.2 Mathematical visual keyboard
+#### 3.3.2 Optional Use Cases
 
-3.3.1.3 Results display list
+//in here
 
-### 3.4 Performance Requirements
+### 3.4 External Interface Requirements
 
-3.4.1 Search algorithm needs to be performed in a reasonable amount of time.
+#### 3.4.1 User Interfaces
 
-3.4.2 The confidence rating needs to be an accurate reference for users to see how similar a problem is to theirs.
+3.4.1.1 Search Bar
 
-### 3.5 Design Constraints
+3.4.1.2 Mathematical visual keyboard
 
-3.5.1 The fonts we use need to be neat and readable
+3.4.1.3 Results display list
 
-3.5.2 We need to have our own keyboard that appears when users start typing in the search bar. This keyboard needs to fit neatly on the screen without the user having to scroll horizontally to get the different ends of the keyboard.
+### 3.5 Performance Requirements
 
-3.5.3 Search bar and output fields need to be responsive. Horizontal scrolling will be disabled.
+3.5.1 Search algorithm needs to be performed in a reasonable amount of time.
 
-3.5.4 The colour scheme we choose needs to have a good contrast to improve readability.
+3.5.2 The confidence rating needs to be an accurate reference for users to see how similar a problem is to theirs.
 
-### 3.6 Non Functional Requirements
+### 3.6 Design Constraints
 
-#### 3.6.1 Availability
+3.6.1 The fonts we use need to be neat and readable
 
-3.6.1.1 The system needs to be able to work on mobile devices as well as laptops and PCs.
+3.6.2 We need to have our own keyboard that appears when users start typing in the search bar. This keyboard needs to fit neatly on the screen without the user having to scroll horizontally to get the different ends of the keyboard.
 
-3.6.1.2 The system should work Windows and Android operating systems.
+3.6.3 Search bar and output fields need to be responsive. Horizontal scrolling will be disabled.
 
-#### 3.6.2 Security
+3.6.4 The colour scheme we choose needs to have a good contrast to improve readability.
 
-3.6.2.1 User account passwords need to be secured through encryption.
+### 3.7 Non Functional Requirements
 
-3.6.2.2 Need to protect search bar against SQL Injections.
+#### 3.7.1 Availability
 
-#### 3.6.3 Maintainability
+3.7.1.1 The system needs to be able to work on mobile devices as well as laptops and PCs.
 
-3.6.3.1 Adding new entries to the database should not produce any breaking errors.
+3.7.1.2 The system should work Windows and Android operating systems.
 
-3.6.3.2 The system should be scalable to allow for future implementations.
+#### 3.7.2 Security
 
-### 3.7 Class Diagram
+3.7.2.1 User account passwords need to be secured through encryption.
+
+3.7.2.2 Need to protect search bar against SQL Injections.
+
+#### 3.7.3 Maintainability
+
+3.7.3.1 Adding new entries to the database should not produce any breaking errors.
+
+3.7.3.2 The system should be scalable to allow for future implementations.
+
+### 3.8 Class Diagram
 
 ![MathUDiagramV2](https://db5pap001files.storage.live.com/y4mU-VEHcgWVkYfOH48S_4ZNwy53PYm1j73AVVrtvJ0mLN9ZB23x_WwrCmTig9lzsQgy4_uHNqIn9kuh9YgsJBAjw3lUZ8u3jw-of6lehkI7VeC6L9nxveCvY-MEGoS1q9frnGgvgEpveO9mBgGuUg7uqmZh2GtNiHwXNNNm5qoydnYipcKmOqW97vZ7CiELW2m?width=559&height=443&cropmode=none)
 
-### 3.8 Traceability Matrix
+### 3.9 Traceability Matrix
 
 // TO BE DONE BY 12TH @RISENGA AND @TAWANDA
 
-### 3.9 Use Case Diagram
+### 3.10 Use Case Diagram
 
 ![MathUusecase_diagram drawio (1)](https://user-images.githubusercontent.com/85702473/167875229-2f6e701c-2fe5-4a8a-8e32-bdd8163cfc67.png)
 
-### 3.10 Service Contracts
+### 3.11 Service Contracts
 
-**3.10.1 Search Bar**
+**3.11.1 Search Bar**
 
 Pre-conditions:
 * Receives a math problem as input in the form of a TeX string.
@@ -157,7 +167,7 @@ Actor:
 Scenario:
 * The user enters the problem they wish to find similarities for into the Search Bar, then after pressing the enter key, the app will return a list of problems similar to the entered one. 
 
-**3.10.2 Confidence Score**
+**3.11.2 Confidence Score**
 
 Pre-conditions:
 * Has some input string.
@@ -172,7 +182,7 @@ Actor:
 Scenario:
 * After the user has entered their problem, the system will iterate through all of the problems in the database evaluating their similarity one by one.
 
-**3.10.3 History**
+**3.11.3 History**
 
 Pre-conditions:
 * The user has previously searched for a problem in this session.
@@ -186,7 +196,7 @@ Actor:
 Scenario:
 * The user has been hard at work searching our database for a variety of problems and now wishes to go back to a result they had previously gotten, upon clicking on the search bar they are presented with a drop down of their previous inputs (stored in cookies/session) and clicking on one of these will auto-fill it into the search bar.
 
-**3.10.4 View all problems** 
+**3.11.4 View all problems** 
 
 Pre-conditions:
 * Problems exist in the database
