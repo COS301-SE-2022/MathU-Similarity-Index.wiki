@@ -225,27 +225,27 @@ Scenario:
 
 # 3.12 User Stories
 
-## 3.12.1 USER STORY​ 
+## 3.12.1 User Story​ 
 
-* AS A MATHEMATICS STUDENT I WANT TO BE ABLE TO SEARCH A MATHEMATICS QUESTION SO THAT I CAN FIND SIMILAR QUESTIONS WHICH HAVE ALREADY HAVE ANSWERS. THIS WILL HELP ME PRACTICE AND UNDERDTAND A CONCEPT BETTER.​
+* As a mathematics student I want to be able to search a mathematics question so that I can find similar questions which have already have answers. This will help me practice and understand a concept better.​
 
-### ACCEPTANCE CRITERIA​
+### Acceptance Criteria​
 
-* USER CAN SUBMIT THE QUESTION THROUGH THE SEARCH BAR​
-* USER WILL RECEIVE LIST OF SIMILAR QUESTIONS RANKED BY CONFIDENCE SCORE FROM HIGHEST TO LOWEST AFTER SUCCESSFULLY ENTERING A QUERY​
+* User can submit the question through the search bar​.
+* User will receive list of similar questions ranked by confidence score from highest to lowest after successfully entering a query​.
 
-## 2.12.2 USER STORY
+## 2.12.2 User Story​ 
 
-* WHILE STUDYING AND USING OUR APP,  AS A FORGETFUL STUDENT I WOULD LIKE TO BE ABLE TO VIEW ALL THE SEARCHES THAT I'VE MADE SO I CAN FIND THE PROBLEMS I'M LOOKING FOR AGAIN.​
+* While studying and using our app,  as a forgetful student I would like to be able to view all the searches that I've made so I can find the problems I'm looking for again.​
 
-### ACCEPTANCE CRITERIA​
+### Acceptance Criteria​
 
-* USER CAN VIEW HIS PREVIOUS SEARCH HISTORY VIA CLICKING A CORRESPONDING  BUTTON AND CAN SAVE HIS FAVORITE QUESTIONS​
+* User can view his previous search history via clicking a corresponding  button and can save his favorite questions​.
 
-## 2.12.3 USER STORY
+## 2.12.3 User Story​ 
 
-* AS A STUDENT UNFAMILIAR WITH MATHU'S SIMILARITY INDEX I WOULD LIKE TO VIEW THE PROBLEMS STORED IN THE DATABASE SO I COULD PERHAPS SEE SOME EXAMPLE PROBLEMS BEFORE SEARCHING FOR WHAT I NEED.​
+* As a student unfamiliar with MathU's similarity index I would like to view the problems stored in the database so I could perhaps see some example problems before searching for what I need.​
 
-### ACCEPTANCE CRITERIA​
+### Acceptance Criteria​
 
-* USER CAN VIEW ALL QUESTIONS IN DATABASE ON REQUEST BY CLICKING A BUTTON ON THE HOME PAGE.
+* User can view all questions in database on request by clicking a button on the home page.
