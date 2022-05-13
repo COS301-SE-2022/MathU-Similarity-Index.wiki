@@ -155,7 +155,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.9 Traceability Matrix
 
-![image](https://user-images.githubusercontent.com/92795443/168189413-17e19e67-2c96-480d-8b10-433b0dd8a2f4.png)
+![image](https://user-images.githubusercontent.com/92795443/168191767-489a16d0-63a0-4c5d-91cf-e37235965745.png)
 
 ### 3.10 Use Case Diagram
 
