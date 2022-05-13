@@ -151,7 +151,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.8 Class Diagram
 
-![MathUDiagramV2](https://db5pap001files.storage.live.com/y4mU-VEHcgWVkYfOH48S_4ZNwy53PYm1j73AVVrtvJ0mLN9ZB23x_WwrCmTig9lzsQgy4_uHNqIn9kuh9YgsJBAjw3lUZ8u3jw-of6lehkI7VeC6L9nxveCvY-MEGoS1q9frnGgvgEpveO9mBgGuUg7uqmZh2GtNiHwXNNNm5qoydnYipcKmOqW97vZ7CiELW2m?width=559&height=443&cropmode=none)
+![MathUDiagramV3](https://user-images.githubusercontent.com/100787185/168192056-480d25af-55ed-4c64-b635-705a60d00de0.png)
 
 ### 3.9 Traceability Matrix
 
