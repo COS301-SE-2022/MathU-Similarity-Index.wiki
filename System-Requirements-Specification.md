@@ -85,11 +85,23 @@ We are under the assumption that there exists a database that contains “seen-b
 
 #### 3.3.1 Core Use Cases
 
-//in here
+3.3.1.1 The user wants to find problems similar to one he/she is struggling with, so they would input their problem into the search bar and click search, the system will then display to the user a list of similar problems.
+
+3.3.1.2 The user wants to quickly enter a problem he/she has previously searched for during this session, so when he/she clicks on the search bar it should display all of their previous searches so that they can click on one and it will be auto inputted into the search bar and searched for.
+
+3.3.1.3 The user would like to see all the problems in the database, this will be displayed to him/her after they click the corresponding button on the home page.
 
 #### 3.3.2 Optional Use Cases
 
-//in here
+3.3.2.1 The user would like to sign up or log into their account, there should be functionality to cater for this.
+
+3.3.2.2 A user who's logged in wants to save a problem, to their account, that they found useful.
+
+3.3.2.3 A user has light sensitive eyes and would like to be able to switch between dark mode and light mode, and have this setting "remembered" by the system.
+
+3.3.2.4 Some users would like to have their typo's autocorrected by the system when they make simple errors.
+
+3.3.2.5 Users would like to be able to see their search history associated with their account, this data should be stored outside of the current session.
 
 ### 3.4 External Interface Requirements
 
@@ -143,7 +155,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.9 Traceability Matrix
 
-// TO BE DONE BY 12TH @RISENGA AND @TAWANDA
+![image](https://user-images.githubusercontent.com/92795443/168189413-17e19e67-2c96-480d-8b10-433b0dd8a2f4.png)
 
 ### 3.10 Use Case Diagram
 
