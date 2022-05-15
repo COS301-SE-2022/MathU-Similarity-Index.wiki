@@ -15,9 +15,16 @@ The overarching theme of this app will be the Flat Design style. This is because
 ![Google](https://user-images.githubusercontent.com/70261903/168475857-dc6b6e1c-03b6-43d5-b7f3-3ae841cd7f46.png)
 
 ## MathPapa
+![MathPapaDB](https://user-images.githubusercontent.com/70261903/168476121-09c8c251-47ab-44eb-8b0d-77b0e65cf08f.jpg)
+![MathPapaHome](https://user-images.githubusercontent.com/70261903/168476129-d6227a8a-a7e5-48fc-8451-e500fbdc5915.jpg)
+![MathPapaMenu](https://user-images.githubusercontent.com/70261903/168476136-82745ff2-bb75-4e46-a3b0-801bdcdbb3eb.jpg)
+![MathPapaSearch](https://user-images.githubusercontent.com/70261903/168476145-39f49a52-6a8e-447d-bc1e-27dc46a5796e.jpg)
 
 
 ## Wolfram Alpha
+![WolframAlphaDB](https://user-images.githubusercontent.com/70261903/168476162-dffcc37e-4e3e-4431-a50f-9fae9dd513ba.png)
+![WolframAlphaHome](https://user-images.githubusercontent.com/70261903/168476168-1a4ccfdc-4fc5-402a-876c-4e6e9e150428.png)
+![WolframAlphaKeyboard](https://user-images.githubusercontent.com/70261903/168476171-ae79ab59-19be-41b1-bdb6-1f587b91cc0c.png)
 
 # Iterations of Designs
 
