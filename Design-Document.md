@@ -9,7 +9,10 @@ The Similarity Index app aims to assist primary school to high school learners w
 # Overarching Theme
 The overarching theme of this app will be the Flat Design style. This is because the design's simple nature will make it easier for the users to focus on the task at hand. The Flat Design style will not distract the users, but will still be visually appealing. Because Flat Design uses linear design elements and negative space, as well as neutral tones and secondary colors, the layout of the app and the display of information will appear neat and organized, which will further allow users to focus on the task at hand.
 
-Another aspect of the overarching theme would be Space and Astronauts. This is because of the use of Space and Astronauts in the MathU Infinity app
+Another aspect of the overarching theme would be Space and Astronauts. This is because of the use of Space and Astronauts in the MathU Infinity app. By having this overarching theme, our design would be better because it would fit in with the MathU brand and image. Our design of the Similarity Index should make the app seem like it is just another page in the MathU Infinity App.
+
+![MathUInf](https://user-images.githubusercontent.com/70261903/168479717-7ca59042-b491-4755-98ae-00603d1aaedc.jpg)
+
 
 # Market Research
 
