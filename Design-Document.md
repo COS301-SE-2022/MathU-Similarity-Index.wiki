@@ -11,6 +11,12 @@ The overarching theme of this app will be the Flat Design style. This is because
 
 # Market Research
 
+## Google
+
+## MathPapa
+
+## Wolfram Alpha
+
 # Iterations of Designs
 
 # App Structure
