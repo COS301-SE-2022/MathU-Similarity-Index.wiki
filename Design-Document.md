@@ -44,13 +44,21 @@ The page looked and functioned exactly how I would expect it to.
 ![MathPapaUEQ_LI](https://user-images.githubusercontent.com/70261903/168476767-3830902d-f8f7-464e-b9f4-8e43c07cecf6.jpg)
 
 #### Obstructive - Supportive (3):
+The app's input area will display what the user typed in as well as what that input would look like in mathematical format. The app allowed the user to switch between a normal text keyboard and a mathematical keyboard. 
 #### Complicated - Easy (3):
+The hint text in the input area along with the big "Calculate It" button made it easy to understand how I was supposed to use it.
 #### Inefficient - Efficient (1):
+Moving between pages was efficient, because of the navigation menu. But getting back to the home page took too many clicks and was inefficient.
 #### Confusing - Clear (3):
+The layout of each page was neat and the title in the app bar made it easy to identify where in the app I was.
 #### Boring - Exciting (-3):
+It was plain. There was a lack of color and animations.
 #### Not Interesting - Interesting (-3):
+It was plain. There was a lack of color and animations.
 #### Conventional - Inventive (-3):
+It just displayed what was typed as well as the answer with the step by step solution.
 #### Usual - Leading Edge (-3):
+It was plain. There was a lack of color and animations.
 
 ## Wolfram Alpha
 ![WolframAlphaDB](https://user-images.githubusercontent.com/70261903/168476162-dffcc37e-4e3e-4431-a50f-9fae9dd513ba.png)
