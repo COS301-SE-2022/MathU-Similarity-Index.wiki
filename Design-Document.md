@@ -14,17 +14,52 @@ The overarching theme of this app will be the Flat Design style. This is because
 ## Google
 ![Google](https://user-images.githubusercontent.com/70261903/168475857-dc6b6e1c-03b6-43d5-b7f3-3ae841cd7f46.png)
 
+### User Experience Questionaire
+![GoogleUEQ_LI](https://user-images.githubusercontent.com/70261903/168476753-a7011e5d-a7d5-453a-853c-59666591ba10.jpg)
+
+#### Obstructive - Supportive ():
+#### Complicated - Easy ():
+#### Inefficient - Efficient ():
+#### Confusing - Clear ():
+#### Boring - Exciting ():
+#### Not Interesting - Interesting ():
+#### Conventional - Inventive ():
+#### Usual - Leading Edge ():
+
 ## MathPapa
 ![MathPapaDB](https://user-images.githubusercontent.com/70261903/168476121-09c8c251-47ab-44eb-8b0d-77b0e65cf08f.jpg)
 ![MathPapaHome](https://user-images.githubusercontent.com/70261903/168476129-d6227a8a-a7e5-48fc-8451-e500fbdc5915.jpg)
 ![MathPapaMenu](https://user-images.githubusercontent.com/70261903/168476136-82745ff2-bb75-4e46-a3b0-801bdcdbb3eb.jpg)
 ![MathPapaSearch](https://user-images.githubusercontent.com/70261903/168476145-39f49a52-6a8e-447d-bc1e-27dc46a5796e.jpg)
 
+### User Experience Questionaire
+![MathPapaUEQ_LI](https://user-images.githubusercontent.com/70261903/168476767-3830902d-f8f7-464e-b9f4-8e43c07cecf6.jpg)
+
+#### Obstructive - Supportive ():
+#### Complicated - Easy ():
+#### Inefficient - Efficient ():
+#### Confusing - Clear ():
+#### Boring - Exciting ():
+#### Not Interesting - Interesting ():
+#### Conventional - Inventive ():
+#### Usual - Leading Edge ():
 
 ## Wolfram Alpha
 ![WolframAlphaDB](https://user-images.githubusercontent.com/70261903/168476162-dffcc37e-4e3e-4431-a50f-9fae9dd513ba.png)
 ![WolframAlphaHome](https://user-images.githubusercontent.com/70261903/168476168-1a4ccfdc-4fc5-402a-876c-4e6e9e150428.png)
 ![WolframAlphaKeyboard](https://user-images.githubusercontent.com/70261903/168476171-ae79ab59-19be-41b1-bdb6-1f587b91cc0c.png)
+
+### User Experience Questionaire
+![WAUEQ_LI](https://user-images.githubusercontent.com/70261903/168476770-0b6fb4b6-689f-49bd-9427-f806cf377cae.jpg)
+
+#### Obstructive - Supportive ():
+#### Complicated - Easy ():
+#### Inefficient - Efficient ():
+#### Confusing - Clear ():
+#### Boring - Exciting ():
+#### Not Interesting - Interesting ():
+#### Conventional - Inventive ():
+#### Usual - Leading Edge ():
 
 # Iterations of Designs
 
