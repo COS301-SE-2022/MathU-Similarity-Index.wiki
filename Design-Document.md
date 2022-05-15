@@ -69,13 +69,21 @@ It was plain. There was a lack of color and animations.
 ![WAUEQ_LI](https://user-images.githubusercontent.com/70261903/168476770-0b6fb4b6-689f-49bd-9427-f806cf377cae.jpg)
 
 #### Obstructive - Supportive (0):
+There were a lot of icons and menus, but a description was at least provided. It felt a bit overwhelming.
 #### Complicated - Easy (-2):
+I would search a problem and then I would be presented with a dashboard which had more information about the answer than I needed. 
 #### Inefficient - Efficient (-3):
+Everything was categorized and this caused me to click too many times just to get to the section I needed.
 #### Confusing - Clear (0):
+Each category had its own color and that made it easy to distinguish between problems.
 #### Boring - Exciting (1):
+The use of color made the page stand out a bit.
 #### Not Interesting - Interesting (2):
+The use of color made the page stand out a bit.
 #### Conventional - Inventive (0):
+It supplied two different keyboards (A normal text and a math keyboard), just like MathPapa. The only thing that was different about this aspect was the color of the keyboards were different, making it easy to identify which keyboard I was using.
 #### Usual - Leading Edge (0):
+It supplied two different keyboards (A normal text and a math keyboard), just like MathPapa. The only thing that was different about this aspect was the color of the keyboards were different, making it easy to identify which keyboard I was using.
 
 # Iterations of Designs
 
