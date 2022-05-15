@@ -14,17 +14,25 @@ The overarching theme of this app will be the Flat Design style. This is because
 ## Google
 ![Google](https://user-images.githubusercontent.com/70261903/168475857-dc6b6e1c-03b6-43d5-b7f3-3ae841cd7f46.png)
 
-### User Experience Questionaire
+### User Experience Questionnaire
 ![GoogleUEQ_LI](https://user-images.githubusercontent.com/70261903/168476753-a7011e5d-a7d5-453a-853c-59666591ba10.jpg)
 
 #### Obstructive - Supportive (2):
+The search suggestions that popped up as I was typing was a nice touch and in some cases it made it quicker for me to search a term as it was the first suggestion that popped up. The "I'm feeling lucky" function is cool because it would take me to the first result and that removed the need for me to go through all the results. 
 #### Complicated - Easy (3):
+It was easy to identify where I needed to click to type. They provided to ways for me to search, by pressing enter while in the search bar or by clicking on the search icon. They also provided a button to clear whatever was in the search bar.
 #### Inefficient - Efficient (1):
+Sometimes the search suggestions were a bit of a distraction because what I wanted to search was not related to the suggestions at all. 
 #### Confusing - Clear (3):
+The layout of the page made the function of each element clear.
 #### Boring - Exciting (-3):
+It was exactly how I'd expect a search bar to be. 
 #### Not Interesting - Interesting (0):
+Nothing about the page stood out for me, but what was nice was the ability to customize the background and the theme.
 #### Conventional - Inventive (-2):
+When compared to other search bars, like Ecosia and DuckDuckGo, it's almost exactly similar.
 #### Usual - Leading Edge (-3):
+The page looked and functioned exactly how I would expect it to.
 
 ## MathPapa
 ![MathPapaDB](https://user-images.githubusercontent.com/70261903/168476121-09c8c251-47ab-44eb-8b0d-77b0e65cf08f.jpg)
@@ -32,7 +40,7 @@ The overarching theme of this app will be the Flat Design style. This is because
 ![MathPapaMenu](https://user-images.githubusercontent.com/70261903/168476136-82745ff2-bb75-4e46-a3b0-801bdcdbb3eb.jpg)
 ![MathPapaSearch](https://user-images.githubusercontent.com/70261903/168476145-39f49a52-6a8e-447d-bc1e-27dc46a5796e.jpg)
 
-### User Experience Questionaire
+### User Experience Questionnaire
 ![MathPapaUEQ_LI](https://user-images.githubusercontent.com/70261903/168476767-3830902d-f8f7-464e-b9f4-8e43c07cecf6.jpg)
 
 #### Obstructive - Supportive (3):
@@ -49,7 +57,7 @@ The overarching theme of this app will be the Flat Design style. This is because
 ![WolframAlphaHome](https://user-images.githubusercontent.com/70261903/168476168-1a4ccfdc-4fc5-402a-876c-4e6e9e150428.png)
 ![WolframAlphaKeyboard](https://user-images.githubusercontent.com/70261903/168476171-ae79ab59-19be-41b1-bdb6-1f587b91cc0c.png)
 
-### User Experience Questionaire
+### User Experience Questionnaire
 ![WAUEQ_LI](https://user-images.githubusercontent.com/70261903/168476770-0b6fb4b6-689f-49bd-9427-f806cf377cae.jpg)
 
 #### Obstructive - Supportive (0):
