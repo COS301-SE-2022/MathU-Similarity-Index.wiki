@@ -143,7 +143,7 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 ![Repo3](https://user-images.githubusercontent.com/70261903/169652969-7f7aa319-9130-4cb1-b2b4-6bcff4685bd9.png)
 
 # App Structure
-![AppStructure](https://user-images.githubusercontent.com/70261903/169655081-9b3735f2-7bc3-4ab9-8b9f-b010c036d0ba.png)
+![AppStructure](https://user-images.githubusercontent.com/70261903/169655120-b779c3f2-821c-4519-b00b-8c6b1e404dde.png)
 
 # Color Scheme
 
