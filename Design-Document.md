@@ -96,123 +96,39 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 
 ### Splash Page
 
-<table>
-<tr>
-<td>
 ![Home1](https://user-images.githubusercontent.com/70261903/169652340-6ce49c96-3f10-470e-99d8-fa8300a27d77.png)
-</td>
-<td>
-![Home2](https://user-images.githubusercontent.com/70261903/169652353-5a8f4350-0dce-402e-9900-342bc7747df1.png)
-</td>
-<td>
-![Home3](https://user-images.githubusercontent.com/70261903/169652365-2ad85943-aa01-4a26-ac5d-ae8e14e02bee.png)
-</td>
-</tr>
 
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
+![Home2](https://user-images.githubusercontent.com/70261903/169652353-5a8f4350-0dce-402e-9900-342bc7747df1.png)
+
+![Home3](https://user-images.githubusercontent.com/70261903/169652365-2ad85943-aa01-4a26-ac5d-ae8e14e02bee.png)
 
 ### Navigation
 
-<table>
-<tr>
-<td>
 ![Nav1](https://user-images.githubusercontent.com/70261903/169652390-1730e016-ea06-421b-b002-f69e7168686e.png)
-</td>
-<td>
-![Nav2](https://user-images.githubusercontent.com/70261903/169652400-c86e9180-ccb1-483d-b449-682c41b0b015.png)
-</td>
-<td>
-![Nav3](https://user-images.githubusercontent.com/70261903/169652410-dacefce7-4857-4314-8453-ffb3ee974639.png)
-</td>
-</tr>
 
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
+![Nav2](https://user-images.githubusercontent.com/70261903/169652400-c86e9180-ccb1-483d-b449-682c41b0b015.png)
+
+![Nav3](https://user-images.githubusercontent.com/70261903/169652410-dacefce7-4857-4314-8453-ffb3ee974639.png)
 
 ### Search Bar and Results
 
-<table>
-<tr>
-<td>
 ![Search1](https://user-images.githubusercontent.com/70261903/169652448-f7fb20d8-af82-46af-ab0e-078fc30b61ec.png)
-</td>
-<td>
-![Search2](https://user-images.githubusercontent.com/70261903/169652457-b7e1f713-ed56-48d4-9607-fd0ea82c6a70.png)
-</td>
-<td>
-![Search3](https://user-images.githubusercontent.com/70261903/169652462-058478eb-44a3-4182-a02a-2cf42d5e2838.png)
-</td>
-</tr>
 
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
+![Search2](https://user-images.githubusercontent.com/70261903/169652457-b7e1f713-ed56-48d4-9607-fd0ea82c6a70.png)
+
+![Search3](https://user-images.githubusercontent.com/70261903/169652462-058478eb-44a3-4182-a02a-2cf42d5e2838.png)
 
 ### History Page
 
-<table>
-<tr>
-<td>
 ![Hist1](https://user-images.githubusercontent.com/70261903/169652476-e8670bf3-7c62-460c-a88e-0eb08751a227.png)
-</td>
-<td>
-![Hist2](https://user-images.githubusercontent.com/70261903/169652485-a4be9b4d-6ff5-4a0b-a40b-cc13f956d7b2.png)
-</td>
-<td>
-![Hist3](https://user-images.githubusercontent.com/70261903/169652498-6f14b0d1-9935-471c-83d2-c8fce3ecfe2d.png)
-</td>
-</tr>
 
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
+![Hist2](https://user-images.githubusercontent.com/70261903/169652485-a4be9b4d-6ff5-4a0b-a40b-cc13f956d7b2.png)
+
+![Hist3](https://user-images.githubusercontent.com/70261903/169652498-6f14b0d1-9935-471c-83d2-c8fce3ecfe2d.png)
 
 ### Saved Searches Page
 
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
 ### View All Solutions
-
-<table>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
 
 # App Structure
 
