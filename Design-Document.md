@@ -97,51 +97,92 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 ### Splash Page
 
 ![Home1](https://user-images.githubusercontent.com/70261903/169652340-6ce49c96-3f10-470e-99d8-fa8300a27d77.png)
-
+<br />
+- classic Nav bar on top
+- Have keyboard show at all times
+<br />
 ![Home2](https://user-images.githubusercontent.com/70261903/169652353-5a8f4350-0dce-402e-9900-342bc7747df1.png)
-
+<br />
+- Search icon going to be in the way of the users typing?
+<br />
 ![Home3](https://user-images.githubusercontent.com/70261903/169652365-2ad85943-aa01-4a26-ac5d-ae8e14e02bee.png)
-
+- Have a section below the search bar which essentially acts like a nav bar
+<br />
 ### Navigation
 
 ![Nav1](https://user-images.githubusercontent.com/70261903/169652390-1730e016-ea06-421b-b002-f69e7168686e.png)
-
+<br />
+-Formatting tips (How to/ tutorial)
+<br />
 ![Nav2](https://user-images.githubusercontent.com/70261903/169652400-c86e9180-ccb1-483d-b449-682c41b0b015.png)
-
+<br />
+<br />
 ![Nav3](https://user-images.githubusercontent.com/70261903/169652410-dacefce7-4857-4314-8453-ffb3ee974639.png)
-
+<br />
+- Topic header
+- Footer navigation
+<br />
 ### Search Bar and Results
 
 ![Search1](https://user-images.githubusercontent.com/70261903/169652448-f7fb20d8-af82-46af-ab0e-078fc30b61ec.png)
-
+<br />
+- Ordered from recent to latest
+<br />
 ![Search2](https://user-images.githubusercontent.com/70261903/169652457-b7e1f713-ed56-48d4-9607-fd0ea82c6a70.png)
+<br />
 
+<br />
 ![Search3](https://user-images.githubusercontent.com/70261903/169652462-058478eb-44a3-4182-a02a-2cf42d5e2838.png)
-
+<br />
+- Sort according to confidence score
+- show solution and confidence score
+- Have to click on solution to see step-by-step
+<br />
 ### History Page
 
 ![Hist1](https://user-images.githubusercontent.com/70261903/169652476-e8670bf3-7c62-460c-a88e-0eb08751a227.png)
-
+<br />
+- Button To show solution to that question
+<br />
 ![Hist2](https://user-images.githubusercontent.com/70261903/169652485-a4be9b4d-6ff5-4a0b-a40b-cc13f956d7b2.png)
-
+<br />
+- Stick to mathu theme
+<br />
 ![Hist3](https://user-images.githubusercontent.com/70261903/169652498-6f14b0d1-9935-471c-83d2-c8fce3ecfe2d.png)
-
+<br />
+- Logo takes you back to home
+- Filter to see history from certain time periods
+<br />
 ### Saved Searches Page
 
 ![Save1](https://user-images.githubusercontent.com/70261903/169652929-4686c763-d053-4c1d-9fe7-2a8dba8ccd18.png)
-
+<br />
+- Meta data for about question (What type)
+- Which question it was similar to
+<br />
 ![Save2](https://user-images.githubusercontent.com/70261903/169652932-1340fca8-3fd8-43bd-ad9f-3a1f6c746e1f.png)
+<br />
 
+<br />
 ![Save3](https://user-images.githubusercontent.com/70261903/169652936-884e1944-75d4-462b-9f7c-1993b4dc115b.png)
-
+<br />
+- Filter
+- Organised in topic/ sub-topics
+<br />
 ### View All Solutions
 
 ![Repo1](https://user-images.githubusercontent.com/70261903/169652946-a2d2497d-1508-4ce4-8420-fd485e7ade60.png)
-
+<br />
+- Table format
+- questions, answer, other
+<br />
 ![Repo2](https://user-images.githubusercontent.com/70261903/169652956-f2545e2c-5a39-4da2-8053-c698595d66cb.png)
-
+<br />
+<br />
 ![Repo3](https://user-images.githubusercontent.com/70261903/169652969-7f7aa319-9130-4cb1-b2b4-6bcff4685bd9.png)
-
+<br />
+- Organised in topics and sub topics
+<br />
 # App Structure
 
 # Color Scheme
