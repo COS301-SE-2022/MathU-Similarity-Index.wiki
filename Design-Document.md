@@ -146,6 +146,7 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 ![AppStructure](https://user-images.githubusercontent.com/70261903/169655120-b779c3f2-821c-4519-b00b-8c6b1e404dde.png)
 
 # Color Scheme
+![ColorScheme](https://user-images.githubusercontent.com/70261903/169655513-556b6d95-ba2b-435f-88dc-6ee91368dd29.png)
 
 # Personas
 
