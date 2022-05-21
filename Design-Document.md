@@ -128,7 +128,19 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 
 ### Saved Searches Page
 
+![Save1](https://user-images.githubusercontent.com/70261903/169652929-4686c763-d053-4c1d-9fe7-2a8dba8ccd18.png)
+
+![Save2](https://user-images.githubusercontent.com/70261903/169652932-1340fca8-3fd8-43bd-ad9f-3a1f6c746e1f.png)
+
+![Save3](https://user-images.githubusercontent.com/70261903/169652936-884e1944-75d4-462b-9f7c-1993b4dc115b.png)
+
 ### View All Solutions
+
+![Repo1](https://user-images.githubusercontent.com/70261903/169652946-a2d2497d-1508-4ce4-8420-fd485e7ade60.png)
+
+![Repo2](https://user-images.githubusercontent.com/70261903/169652956-f2545e2c-5a39-4da2-8053-c698595d66cb.png)
+
+![Repo3](https://user-images.githubusercontent.com/70261903/169652969-7f7aa319-9130-4cb1-b2b4-6bcff4685bd9.png)
 
 # App Structure
 
