@@ -92,6 +92,20 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 
 # Iterations of Designs
 
+## Crazy 8 Designs
+
+### Splash Page
+
+### Navigation
+
+### Search Bar and Results
+
+### History Page
+
+### Saved Searches Page
+
+### View All Solutions
+
 # App Structure
 
 # Color Scheme
