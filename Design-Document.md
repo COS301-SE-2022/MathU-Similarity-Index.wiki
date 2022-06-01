@@ -149,5 +149,10 @@ It supplied two different keyboards (A normal text and a math keyboard), just li
 ![ColorScheme](https://user-images.githubusercontent.com/70261903/169655513-556b6d95-ba2b-435f-88dc-6ee91368dd29.png)
 
 # Personas
+![BobVance](https://user-images.githubusercontent.com/70261903/171425834-a01c2113-a8d8-44f9-8b4b-3a5405442764.png)
+<br />
+![ChazWozniak ](https://user-images.githubusercontent.com/70261903/171425900-6dee4f77-1911-4151-8e38-5650f3850eaa.png)
+<br />
+![ShonaKelly](https://user-images.githubusercontent.com/70261903/171425955-2babcb8e-2ff4-4a4f-b9e7-70212a818437.png)
 
 # User Journey
