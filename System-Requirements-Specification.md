@@ -249,3 +249,12 @@ Scenario:
 ### Acceptance Criteria​
 
 * User can view all questions in database on request by clicking a button on the home page.
+
+# 3.13 Architectural Structure
+We will be following the decomposition design strategy. We believe that this choice will allow us to look at how each component in our system will interact with one another and to understand how each component will function within the system. This strategy will also make it easier for us to identify important sub-systems, which will allow us to prioritise the development order of these sub-systems. 
+The decomposition design strategy will also allow us to monitor whether we are developing components according to the quality requirements of the system. By having to develop components according to quality requirements, we can better set goals and functions that a component needs to achieve and perform for us to judge the component as working correctly or not.
+
+Because we are developing an interactive system, we will be making use of the N-Tier Architecture style. We will be making use of 3 main layers for this architectural style, namely: the frontend layer, the API layer, and the backend layer. Because of the loose coupling between the layers, the system will be scalable as modifications to one layer should not affect the other layers.
+It would make sense for us to make use of the Persistence Framework architectural style in our API and backend layers, so that it would be easy for us to manage communication between the API and the databases.
+
+![image](https://user-images.githubusercontent.com/70261903/172970941-a079de4b-69a7-4096-b4fb-cfde66d5f634.png)
