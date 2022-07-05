@@ -129,9 +129,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 3.2.14 A user has light sensitive eyes and would like to be able to switch between dark mode and light mode, and have this setting "remembered" by the system.
 
-3.2.15 Some users would like to have their typo's autocorrected by the system when they make simple errors.
-
-3.2.16 Users would like to be able to see their search history associated with their account, this data should be stored outside of the current session.
+3.2.15 Users would like to be able to see their search history associated with their account, this data should be stored outside of the current session.
 
 ### 3.4 External Interface Requirements
 
