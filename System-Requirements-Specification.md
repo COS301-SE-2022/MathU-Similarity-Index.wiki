@@ -65,21 +65,37 @@ We are under the assumption that there exists a database that contains “seen-b
 
 3.1.1 Consume an unseen problem, and display a list of similar problems.
 
-3.1.2 The list should be organised based on how similar the problems are to the input (confidence rating).
+3.1.2 User profiles (logging in / signing up)
 
-3.1.3 A user can then select a problem from the list to view its memo.
+3.1.3 The list should be organised based on how similar the problems are to the input (confidence rating).
 
-### 3.2 Optional Functional Requirements
+3.1.4 A user can then select a problem from the list to view its memo.
 
-3.2.1 User profiles (logging in / signing up)
+3.1.5 Search caching, as well as pre-loading for similarities.
 
-3.2.2 Users can save memos and organise them into folders or groups
+3.1.6 The system should use Machine learning/AI to assist in the calculation of the similarity indexing.
 
-3.2.3 Users can switch between light and dark mode (this is remembered by the system)
+3.1.7 The system should auto-categorise the problems in its database. These categories could be quadratic equations, differentiation etc. 
 
-3.2.4 Should suggest alternatives when users enter input that is not identifiable
+3.1.8 Filter search results by category optionally.
 
-3.2.5 Users can view their search history (Previous Search Queries).
+3.1.9 Admin Page where admin users can manage, upload and remove equations from the database.
+
+3.1.10 If the user searches for a problem that is not in the database, the system should add that problem to the database. (on/off in the admin page)
+
+3.1.11 System should convert between mathML/LaTex to some displayable format.
+
+3.1.12 Users/admins have the ability to attach a link (to a solution online) to a problem that doesn't have an approved solution.
+
+3.1.13 Comments section where users can discuss solutions to problems, interesting similarities etc.
+
+3.1.14 Basic problem solving functionality.
+
+3.1.15 Users can view their search history (Previous Search Queries).
+
+3.1.16 Users can save memos and organise them into folders or groups
+
+3.1.17 Users can switch between light and dark mode
 
 ### 3.3 Use Cases
 
