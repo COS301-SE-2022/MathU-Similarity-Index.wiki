@@ -63,61 +63,75 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.1 Functional Requirements
 
-3.1.1 Consume an unseen problem, and display a list of similar problems.
+3.1.1 Consume an unseen problem in a search bar, and display a list of similar problems.
 
 3.1.2 User profiles (logging in / signing up)
 
-3.1.3 The list should be organised based on how similar the problems are to the input (confidence rating).
+3.1.3 The results list should be organised based on how similar the problems are to the input (confidence rating).
 
-3.1.4 A user can then select a problem from the list to view its memo.
+3.1.4 A user can click a view all problems button to see all the problems in the database.
 
 3.1.5 Search caching, as well as pre-loading for similarities.
 
-3.1.6 The system should use Machine learning/AI to assist in the calculation of the similarity indexing.
+3.1.6 Clear search cache and/or preloading.
 
-3.1.7 The system should auto-categorise the problems in its database. These categories could be quadratic equations, differentiation etc. 
+3.1.7 The system should use Machine learning/AI to assist in the calculation of the similarity indexing.
 
-3.1.8 Filter search results by category optionally.
+3.1.8 The system should auto-categorise the problems in its database. These categories could be quadratic equations, differentiation etc. 
 
-3.1.9 Admin Page where admin users can manage, upload and remove equations from the database.
+3.1.9 Filter search results by category optionally.
 
-3.1.10 If the user searches for a problem that is not in the database, the system should add that problem to the database. (on/off in the admin page)
+3.1.10 Admin Page where admin users can manage, upload and remove equations from the database.
 
-3.1.11 System should convert between mathML/LaTex to some displayable format.
+3.1.11 If the user searches for a problem that is not in the database, the system should add that problem to the database. (on/off in the admin page)
 
-3.1.12 Users/admins have the ability to attach a link (to a solution online) to a problem that doesn't have an approved solution.
+3.1.12 System should convert between mathML/LaTex to some displayable format.
 
-3.1.13 Comments section where users can discuss solutions to problems, interesting similarities etc.
+3.1.13 Users/admins have the ability to attach a link (to a solution online) to a problem that doesn't have an approved solution.
 
-3.1.14 Basic problem solving functionality.
+3.1.14 Comments section where users can discuss solutions to problems, interesting similarities etc.
 
-3.1.15 Users can view their search history (Previous Search Queries).
+3.1.15 Basic problem solving functionality.
 
-3.1.16 Users can save memos and organise them into folders or groups
+3.1.16 Users can view their search history (Previous Search Queries).
 
-3.1.17 Users can switch between light and dark mode
+3.1.17 Users can save memos and organise them into folders or groups
+
+3.1.18 Users can switch between light and dark mode
 
 ### 3.2 Use Cases
 
-#### 3.2.1 Core Use Cases
+3.2.1 The user wants to find problems similar to one he/she is struggling with, so they would input their problem into the search bar and click search, the system will then display to the user a list of similar problems.
 
-3.2.1.1 The user wants to find problems similar to one he/she is struggling with, so they would input their problem into the search bar and click search, the system will then display to the user a list of similar problems.
+3.2.2 The user would like to sign up or log into their account, functionality to cater for this.
 
-3.2.1.2 The user wants to quickly enter a problem he/she has previously searched for during this session, so when he/she clicks on the search bar it should display all of their previous searches so that they can click on one and it will be auto inputted into the search bar and searched for.
+3.2.3 A user wishes to browse through a list of problems (not necessarily sorted) and thus clicks the view all problems button to do so. 
 
-3.2.1.3 The user would like to see all the problems in the database, this will be displayed to him/her after they click the corresponding button on the home page.
+3.2.4 The user wants to quickly enter a problem he/she has previously searched for during this session, so when he/she clicks on the search bar it should display all of their previous searches so that they can click on one and it will be auto inputted into the search bar and searched for.
 
-#### 3.2.2 Optional Use Cases
+3.2.5 The user would like to see all the problems in the database, this will be displayed to him/her after they click the corresponding button on the home page.
 
-3.2.2.1 The user would like to sign up or log into their account, there should be functionality to cater for this.
+3.2.6 An admin user wishes to increase responsiveness and thus sets the server to preload similarities between all problems, this is done in the admin window.
 
-3.2.2.2 A user who's logged in wants to save a problem, to their account, that they found useful.
+3.2.7 Also in the admin window, an admin user can turn on or off search caching, (if a problems similarity has not already been calculated and stored, it is stored).
 
-3.2.2.3 A user has light sensitive eyes and would like to be able to switch between dark mode and light mode, and have this setting "remembered" by the system.
+3.2.8 Admins can set when the search cache is automatically cleared, or manually clear it themselves.
 
-3.2.2.4 Some users would like to have their typo's autocorrected by the system when they make simple errors.
+3.2.9 A user wishes to filter his search results to only a certain category (eg. Differentiation), using the available options this is done.
 
-3.2.2.5 Users would like to be able to see their search history associated with their account, this data should be stored outside of the current session.
+3.2.10 An admin user can add unknown problems to the database (they are listed in the admin window) as well as configure auto additions to the database.
+
+3.2.11 Functionality for admins/users to attach links to solutions online, to a problem. (could just be in comments, but preferably have a verified answer system)
+
+3.2.12 A user wants to comment on how difficult a problem is, or ask questions, and is able to do so on each problem.
+
+3.2.13 A user who's logged in wants to save a problem, to their account, that they found useful.
+
+3.2.14 A user has light sensitive eyes and would like to be able to switch between dark mode and light mode, and have this setting "remembered" by the system.
+
+3.2.15 Some users would like to have their typo's autocorrected by the system when they make simple errors.
+
+3.2.16 Users would like to be able to see their search history associated with their account, this data should be stored outside of the current session.
 
 ### 3.4 External Interface Requirements
 
