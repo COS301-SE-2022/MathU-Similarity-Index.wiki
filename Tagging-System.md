@@ -6,6 +6,7 @@ The following list of tags are what our system is capable of recognizing:
 * Integration
 * Quadratic Equation
 * Trigonometric Functions (problem contains sin, cos, tan etc. )
+* Surds (problem contains square roots or roots of any order)
 * Straight line
 * Parabola
 * Hyperbola
