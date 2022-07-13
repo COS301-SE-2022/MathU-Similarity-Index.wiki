@@ -4,3 +4,4 @@ The following list of tags are what our system is capable of recognizing:
 * Differentiation
 * Integration
 * Quadratic Equation
+* Trigonometric Functions (problem contains sin, cos, tan etc. )
