@@ -1,5 +1,6 @@
 The following list of tags are what our system is capable of recognizing:
 * Equation
+* Function (in form f(x) = ... )
 * Statement
 * Inequality
 * Differentiation
