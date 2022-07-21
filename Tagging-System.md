@@ -1,14 +1,14 @@
 The following list of tags are what our system is capable of recognizing:
-* Equation
-* Function (in form f(x) = ... )
-* Statement
-* Inequality
-* Differentiation
-* Integration
-* Limits
-* Quadratic Equation
-* Trigonometric Functions (problem contains sin, cos, tan etc. )
-* Surds (problem contains square roots or roots of any order)
+* Equation &#x2611;
+* Function (in form f(x) = ... ) &#x2611;
+* Statement &#x2611;
+* Inequality &#x2611;
+* Differentiation &#x2611;
+* Integration &#x2611;
+* Limits &#x2611;
+* Quadratic Equation &#x2611;
+* Trigonometric Functions (problem contains sin, cos, tan etc. ) &#x2611;
+* Surds (problem contains square roots or roots of any order) &#x2611;
 * Straight line
 * Parabola
 * Hyperbola
