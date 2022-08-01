@@ -285,4 +285,7 @@ The decomposition design strategy will also allow us to monitor whether we are d
 Because we are developing an interactive system, we will be making use of the N-Tier Architecture style. We will be making use of 3 main layers for this architectural style, namely: the frontend layer, the API layer, and the backend layer. Because of the loose coupling between the layers, the system will be scalable as modifications to one layer should not affect the other layers.
 It would make sense for us to make use of the Persistence Framework architectural style in our API and backend layers, so that it would be easy for us to manage communication between the API and the databases.
 
-![image](https://user-images.githubusercontent.com/70261903/172970941-a079de4b-69a7-4096-b4fb-cfde66d5f634.png)
+![New Architectural Diagram Final 2 p1 drawio](https://user-images.githubusercontent.com/100787185/182133917-9f10e028-8949-4953-a949-5df3215d8e7b.png)
+![New Architectural Diagram Final 2-2 p2 drawio](https://user-images.githubusercontent.com/100787185/182133948-c5576fe0-cc34-4f13-91f9-eda6e454c841.png)
+![COS 310 Capstone DB Schema V1](https://user-images.githubusercontent.com/100787185/182133966-46f85d99-52b1-43ac-a366-24c111319769.png)
+
