@@ -8,9 +8,7 @@ The purpose of this SRS document is to highlight the functional and non-function
 
 ###  1.2 Scope of Product
 
-The MathU Similarity Index App will accept a mathematical problem as user input and return a list of similar equations, along with detailed steps on how to solve those problems. The app should also provide a confidence rating for each equation returned by the algorithm. This confidence rating is used to show how similar the returned equation is to the user input.
-
-The MathU Similarity Index App should not attempt to solve the algebraic equation that a user will input. The app should instead return a list of similar equations that have already been solved from the database so students can solve it themselves and learn from the process.
+The MathU Similarity Index App accepts a mathematical problem as user input and returns a list of similar problems. The app provides a confidence score for each problem returned by the algorithm. This confidence score is used to show how similar the returned equation is to the user input. The MathU Learning App also has functionality to solve basic math problems and gives the users access to past papers and memos. The app will be used to help users better understand the problems they are struggling with and how to solve them.
 
 ###  1.3 Acronyms, Abbreviations, Definitions
 
