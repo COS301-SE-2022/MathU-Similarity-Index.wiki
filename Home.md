@@ -8,6 +8,7 @@ Repository Documentation:
 Hosting Documentation: 
 
 Specifications: 
+* [Spec Documents](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Specifications-Page)
 
 
 Demo Recordings:
