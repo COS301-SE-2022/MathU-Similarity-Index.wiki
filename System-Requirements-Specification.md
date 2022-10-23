@@ -171,6 +171,8 @@ We are under the assumption that there exists a database that contains “seen-b
 
 #### 3.7.3 Maintainability
 
+
+
 3.7.3.1 Adding new entries to the database should not produce any breaking errors.
 
 3.7.3.2 The system should be scalable to allow for future implementations.
@@ -181,7 +183,7 @@ We are under the assumption that there exists a database that contains “seen-b
 
 ### 3.9 Traceability Matrix
 
-![image](https://drive.google.com/file/d/1mApWF_Dk8AfIehwghoIPnIM2ZSL4nI03/view?usp=sharing)
+![image](https://user-images.githubusercontent.com/85702473/197420820-08d67b78-20f3-4347-9aab-a5455fce16f4.png)
 
 ### 3.10 Use Case Diagram
 
