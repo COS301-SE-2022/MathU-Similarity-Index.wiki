@@ -1,8 +1,10 @@
 Welcome to the MathU-Similarity-Index wiki!
 
+![WhatsApp Image 2022-10-10 at 17 22 05](https://user-images.githubusercontent.com/85702473/197421634-2eebbf01-f6e5-4eff-a21e-cad458502f57.jpg)
+
 The Segmentation-Cult team members that worked on the project:
 
-![WhatsApp Image 2022-10-10 at 17 22 05](https://user-images.githubusercontent.com/85702473/197421634-2eebbf01-f6e5-4eff-a21e-cad458502f57.jpg)
+
 
 
 
