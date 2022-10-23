@@ -8,7 +8,6 @@ System Requirement Specification:
 
 ➛ [System specs](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/System-Requirements-Specification)
 
-Hosting Documentation: 
 
 Specifications:
  
