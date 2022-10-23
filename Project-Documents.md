@@ -8,4 +8,3 @@
 
 ## [User Manual](https://drive.google.com/file/d/1enHA9sLaFsxL1BB3OVcVqIR5BT29tp-3/view?usp=sharing)
 
-## [User Manual](https://drive.google.com/file/d/1enHA9sLaFsxL1BB3OVcVqIR5BT29tp-3/view?usp=sharing)
