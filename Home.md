@@ -20,7 +20,8 @@ Demo Recordings:
 ➛ [Demo Recordings Page](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Demo-Recordings) 
 
 Project Board: 
-* [Project-B](https://github.com/COS301-SE-2022/MathU-Similarity-Index/projects/1)
+
+➛ [Project-B](https://github.com/COS301-SE-2022/MathU-Similarity-Index/projects/1)
 
 FAQ:
 
