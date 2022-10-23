@@ -2,6 +2,10 @@ Welcome to the MathU-Similarity-Index wiki!
 
 The Segmentation-Cult team members that worked on the project:
 
+![WhatsApp Image 2022-10-10 at 17 22 05](https://user-images.githubusercontent.com/85702473/197421634-2eebbf01-f6e5-4eff-a21e-cad458502f57.jpg)
+
+
+
 ➛ [Team members](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Segmentation-Cult-Members)
 
 System Requirement Specification: 
