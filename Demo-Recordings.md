@@ -9,4 +9,4 @@ Welcome to the Demo Recordings Page
 
 ## [SegmentationCult-Demo4](https://drive.google.com/file/d/1yN_QWnFyYcFSBnboLs1pbX5Nvv_xskiC/view?usp=sharing)
 
-## [SegmentationCult-Final Demo](https://drive.google.com/drive/folders/1YrZaqdLPws54vTlXop0kBUxQEBJF6WNb?usp=sharing)
+## [SegmentationCult-Final Demo](https://drive.google.com/file/d/1joZFyx0h2uEbJD0ehQPKjXDc5mY7GumV/view?usp=sharing)
