@@ -24,15 +24,10 @@ Demo Recordings:
 
 ➛ [Demo Recordings Page](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Demo-Recordings) 
 
+Final Demo Recording:
+
+➛ [Final Demo Recording](https://drive.google.com/drive/folders/1YrZaqdLPws54vTlXop0kBUxQEBJF6WNb?usp=sharing)
+
 Project Board: 
 
 ➛ [Project-B](https://github.com/COS301-SE-2022/MathU-Similarity-Index/projects/1)
-
-
-
-
-
-
-
- 
-
