@@ -26,7 +26,7 @@ Demo Recordings:
 
 Final Demo Recording:
 
-➛ [Final Demo Recording](https://drive.google.com/drive/folders/1YrZaqdLPws54vTlXop0kBUxQEBJF6WNb?usp=sharing)
+➛ [Final Demo Recording](https://drive.google.com/file/d/1joZFyx0h2uEbJD0ehQPKjXDc5mY7GumV/view?usp=sharing)
 
 Project Board: 
 
