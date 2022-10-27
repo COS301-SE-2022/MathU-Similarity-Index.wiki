@@ -17,7 +17,7 @@ System Requirement Specification:
 
 Specifications:
  
-➛ [Spec Documents](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Specifications-Page)
+➛ [Spec Documents](https://github.com/COS301-SE-2022/MathU-Similarity-Index/wiki/Project-Documents)
 
 
 Demo Recordings:
